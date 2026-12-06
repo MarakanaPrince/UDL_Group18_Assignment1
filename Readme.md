@@ -14,6 +14,8 @@
 M.Tech. Artificial Intelligence/Machine Learning
 </div>
 
+<div align="justify" style="color: navy !important;">
+
 ## 1. Experimental Setup & Methodology
 To evaluate unsupervised representation learning across varying levels of spatial complexity, both benchmark datasets were standardized to identical dimensions:
 
@@ -52,13 +54,13 @@ The table below summarizes the average per-image reconstruction PSNR and downstr
 *(Top row: Original images | Bottom row: Reconstructed images)*
 
 * **Task 1: Standard PCA (PSNR: 18.07 dB)**
-  ![Task 1 MNIST](task1_mnist.png)
+  ![Task 1 MNIST](assets/task1_mnist.png)
 
 * **Task 2: Single-Layer Autoencoder (PSNR: 20.10 dB)**
-  ![Task 2 MNIST](task2_mnist.png)
+  ![Task 2 MNIST](assets/task2_mnist.png)
 
 * **Task 3: Deep Convolutional Autoencoder (PSNR: 24.09 dB)**
-  ![Task 3 MNIST](task3_mnist.png)
+  ![Task 3 MNIST](assets/task3_mnist.png)
 
 ---
 
@@ -66,13 +68,13 @@ The table below summarizes the average per-image reconstruction PSNR and downstr
 *(Top row: Original images | Bottom row: Reconstructed images)*
 
 * **Task 1: Standard PCA (PSNR: 21.48 dB)**
-  ![Task 1 CIFAR10](task1_cifar.png)
+  ![Task 1 CIFAR10](assets/task1_cifar.png)
 
 * **Task 2: Single-Layer Autoencoder (PSNR: 19.75 dB)**
-  ![Task 2 CIFAR10](task2_cifar.png)
+  ![Task 2 CIFAR10](assets/task2_cifar.png)
 
 * **Task 3: Deep Convolutional Autoencoder (PSNR: 20.99 dB)**
-  ![Task 3 CIFAR10](task3_cifar.png)
+  ![Task 3 CIFAR10](assets/task3_cifar.png)
 
 ---
 
@@ -89,3 +91,4 @@ The table below summarizes the average per-image reconstruction PSNR and downstr
 
 4. **Linear Optimality vs. Neural Optimization on Complex Natural Scenes:**
    On CIFAR-10, Standard PCA slightly outperforms both neural autoencoders in PSNR (21.48 dB vs. 20.99 dB) and 5-fold CV accuracy (29.38% vs. 29.14%), while the Single-Layer AE drops to 19.75 dB. PCA finds the exact global optimum for linear variance preservation, whereas gradient-based training with `ReLU` bottlenecks can suffer from inactive units under tight compression on high-variance natural images. Furthermore, because Logistic Regression is a linear classifier, non-linear features learned by deep networks require either larger latent dimensions or supervised fine-tuning to outperform PCA on complex datasets.
+</div>
