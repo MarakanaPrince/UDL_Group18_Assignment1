@@ -2,4 +2,3 @@
 .venv
 figures
 preprocessed_data.npz
-Task4.ipynb
