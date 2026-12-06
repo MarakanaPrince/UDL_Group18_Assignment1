@@ -2,3 +2,4 @@
 .venv
 figures
 preprocessed_data.npz
+Readme.md
