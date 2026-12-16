@@ -1,4 +1,5 @@
 .idea
 .venv
 figures
-preprocessed_data.npz
+preprocessed_data.npz.DS_Store
+.DS_Store
